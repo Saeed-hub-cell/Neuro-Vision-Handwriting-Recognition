@@ -69,12 +69,6 @@ My primary responsibilities in this group project included:
 
 The repository includes sample handwritten digit images that can be used to test the prediction system.
 
-## 🌐 Live Application
-
-Try NeuroVision AI:
-
-https://neurovision-dz9qvrizv37pyyxpnmfe8h.streamlit.app/
-
 ## ⚙️ Installation & Setup
 
 ### 1. Clone the Repository
